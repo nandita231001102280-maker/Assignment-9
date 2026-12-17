@@ -1,0 +1,5 @@
+{
+  "blogs": [
+    { "id": 1, "title": "Getting started with React", "content": "React builds user interfaces from small reusable components.", "image": "", "video": "" }
+  ]
+}

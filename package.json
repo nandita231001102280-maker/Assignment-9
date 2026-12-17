@@ -1,0 +1,9 @@
+{
+  "name": "assignment-09-blog-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "server": "json-server --watch db.json --port 5000", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1", "axios": "1.7.9" },
+  "devDependencies": { "vite": "^5.4.0", "json-server": "0.17.4", "@vitejs/plugin-react": "^4.3.0" }
+}
